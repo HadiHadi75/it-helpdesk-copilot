@@ -1,0 +1,6 @@
+fastmcp
+gradio
+langchain-chroma
+langchain-ollama
+langgraph
+python-dotenv
